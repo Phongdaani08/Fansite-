@@ -1,0 +1,240 @@
+/* ======================================================= */
+/* FANSITE NIKON Z8 CSS (Final Polished Design) */
+/* ======================================================= */
+
+/* การตั้งค่าพื้นฐาน */
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #1a1a1a; /* ดำสนิท */
+    color: #f0f0f0; 
+    margin: 0;
+    padding: 0; 
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; 
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+
+.fansite-container {
+    background-color: #2c2c2c; /* พื้นหลังเทาเข้มสำหรับภาพรวม */
+    border: none;
+    border-radius: 0;
+    box-shadow: none; 
+    
+    width: 100%; 
+    max-width: 100%; 
+    padding: 0; 
+    text-align: center;
+}
+
+/* 1. ส่วนหัว: Header Display */
+.camera-display {
+    /* รูปภาพสำหรับ Header (ต้องมีชื่อไฟล์ว่า new-z8-header.jpg) */
+    background-image: url('C:\Users\admin\Downloads\Fullstack2025\Fansite v1\img\x4Svv2teg7xc9ocuww3eeD.jpg'); 
+    background-color: #000000; 
+    
+    color: #ffcc00; 
+    padding: 25px 40px; 
+    margin-bottom: 0; 
+    border-radius: 0; 
+    border-bottom: 5px solid #cc0000; /* แถบสีแดง */
+    
+    background-size: cover; 
+    background-position: bottom center; 
+    background-repeat: no-repeat;
+    position: relative; 
+    overflow: hidden; 
+    min-height: 150px; 
+    
+    display: flex; 
+    flex-direction: column;
+    justify-content: flex-end; 
+    align-items: flex-start;
+    text-align: left;
+}
+
+/* Overlay */
+.header-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* Gradient ทำให้ด้านล่างมืดกว่าด้านบน เพื่อให้ข้อความอ่านง่าย */
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.4) 60%, transparent); 
+    z-index: 1; 
+}
+
+/* จัดตำแหน่งข้อความให้อยู่เหนือ Overlay */
+.camera-display h1,
+.camera-display p {
+    position: relative;
+    z-index: 2; 
+    margin-left: 0; 
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 1); 
+}
+
+.camera-display h1 {
+    margin-top: 0;
+    margin-bottom: 5px;
+    font-size: 3em; 
+    letter-spacing: 2px;
+    color: #ffffff; 
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.9);
+}
+
+.tagline {
+    font-style: italic;
+    font-size: 1.2em;
+    color: #ffcc00; 
+    margin-bottom: 10px;
+}
+
+/* 2. Main Profile Card (ส่วนหลัก) */
+.profile-card {
+    background-color: transparent; 
+    padding: 20px 0 0 0; /* เพิ่ม padding-top 20px ให้ส่วนรูปภาพขยับลงมา */
+    border-radius: 0;
+    text-align: left;
+}
+
+/* 3. ส่วน Profile Image Section (ส่วนรูปภาพ) */
+.profile-image-section {
+    /* รูปภาพหลัก (ต้องมีชื่อไฟล์ว่า x4Svv2teg7xc9ocuww3eeD.jpg) */
+    background-image: url('img/x4Svv2teg7xc9ocuww3eeD.jpg');
+    background-size: contain; 
+    background-position: center;
+    background-repeat: no-repeat;
+    
+    padding: 0; 
+    background-color:transparent; /* ⭐️ สีเทาอ่อนลง เพื่อให้เด่นกว่าพื้นหลังหลัก (#2c2c2c) */
+    border: none;
+    border-radius: 0;
+    margin-bottom: 0; 
+    min-height: 320px; 
+    position: relative; 
+}
+
+/* ⚠️ ส่วน Caption ที่อยู่ใต้ภาพ (เชื่อมต่อกับรูปภาพ) */
+.profile-caption {
+    background-color: transparent; /* ⭐️ ใช้สีเดียวกับรูปภาพเพื่อความต่อเนื่องและ Contrast */
+    padding: 10px 40px 40px 40px; 
+    margin-top: 0; 
+    margin-bottom: 40px; 
+    text-align: center; 
+}
+
+/* จัดรูปแบบหัวข้อหลักที่อยู่ใต้ภาพ */
+.idol-name {
+    margin: 5px 0 0;
+    font-size: 2.5em; 
+    border-bottom: 3px solid #cc0000; 
+    display: inline-block; 
+    padding-bottom: 5px;
+    color: #ffffff; 
+}
+
+/* จัดรูปแบบคำบรรยายใต้ภาพ */
+.role-caption {
+    font-size: 1.1em;
+    font-weight: 400;
+    color: #ffcc00; 
+    margin-bottom: 0;
+}
+
+
+/* ลบโค้ดเก่าที่ขัดแย้ง: ลบสไตล์ที่เคยจัดเรียงข้อความทับรูปภาพออก */
+.profile-image-section h2, .profile-image-section p {
+    margin-left: 0 !important; 
+    margin-right: 0 !important; 
+    border-left: none; 
+    border-right: none; 
+    padding-left: 0;
+    padding-right: 0;
+}
+
+
+/* 4. ส่วนข้อมูล (Features/Bio) - จัดให้อยู่ตรงกลางของจอ */
+.info-section, .bio-section, .specs-section {
+    max-width: 950px; 
+    margin: 0 auto 30px auto; 
+    padding: 25px 30px; 
+    border-left: 5px solid #cc0000; 
+    background-color: #383838; /* ⭐️ ใช้สีเข้มขึ้นเล็กน้อย (#383838) เพื่อแยกออกจากส่วนรูปภาพ (#444444) */
+    border-radius: 6px; 
+}
+
+.info-section h3, .bio-section h3, .specs-section h3 {
+    color: #ffcc00; 
+    margin-top: 0;
+    border-bottom: 1px dashed #666;
+    padding-bottom: 10px;
+    font-size: 1.6em; 
+    letter-spacing: 1px;
+}
+
+.info-section ul {
+    list-style: none;
+    padding: 0;
+    text-align: left;
+}
+
+.info-section li {
+    margin-bottom: 12px;
+    font-size: 1.1em;
+    border-bottom: 1px dotted #555; 
+    padding-bottom: 8px;
+}
+
+.info-section li strong {
+    color: #ffffff; 
+}
+
+/* 5. ส่วน Bio/เรื่องราว */
+.bio-section p {
+    line-height: 1.8; 
+    text-align: justify;
+}
+
+.quote {
+    font-style: italic;
+    color: #ffcc00; 
+    text-align: center;
+    margin-top: 25px;
+    border-top: 1px solid #cc0000; 
+    padding-top: 15px;
+    font-size: 1.2em;
+}
+
+/* 6. ส่วนท้าย */
+.camera-footer {
+    background-color: #111111; 
+    color: #999;
+    padding: 20px 40px; 
+    border-radius: 0; 
+    margin-top: 0;
+}
+
+
+/* การตอบสนองต่อหน้าจอขนาดเล็ก */
+@media (max-width: 768px) {
+    .camera-display {
+        padding: 20px;
+        min-height: 120px; 
+    }
+    .camera-display h1 {
+        font-size: 2em;
+    }
+    .profile-card {
+        padding: 20px 0 0 0; 
+    }
+    .profile-caption {
+        padding: 10px 20px 30px 20px; 
+    }
+    .info-section, .bio-section, .specs-section {
+        margin: 0 auto 20px auto; 
+        padding: 20px;
+        max-width: none; 
+    }
+}
